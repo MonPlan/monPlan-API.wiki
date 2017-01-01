@@ -1,4 +1,4 @@
-Welcome to the monPlan-API wiki!
+As the developers of monPlan, we would like to welcome you and thank you as you take your time visiting this Wiki.
 
 # Introduction
 This is the API Server built on of Node.js used by monPlanR for server side logic. It is built on a `Node.js` stack for a modern and robust system. It has various packages such as `Express`. 
