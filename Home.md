@@ -22,3 +22,5 @@ The API is designed to be robust, broken down into smaller packages allowing it 
 |-- server.js
 ```
 
+Then when you call the api, `server.js` does the relevant route (if missing it will repond with `CANNOT GET blah`), then each individual subdirectory under `/app/` does the relevant route, it will respond with either a status `404 (missing)`
+or a `status 200` then it will respond with the result. Typically these routers use `Binary Search` if necessary.
