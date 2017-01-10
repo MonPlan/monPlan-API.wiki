@@ -1,4 +1,25 @@
 # v0.4.x
+## Introduction of Unit Ratings
+As part of the v0.4.20-rc1 update, we released code so that the API can interact with our mongoDB databsae so that we can deliver unit ratings, at this stage all dataset is set to base rating of 3 (3 out of 5), we are planning so that we can deliver unit ratings to all units so that students can stay informed on each rating.
+
+Each Unit Has 2 Ratings:
+- Enjoyability Rating: this rating shows how enjoyable a unit can be
+- Learnability Rating: how much you learn from this unit
+
+There are two API calls that can be performed:
+- `/unitRatings/(code)`
+   - This returns the rating determined by the code, for example the response looks like:
+      ```
+      {
+  "_id": "58741d833021321acdce85b2",
+  "unitCode": "FIT1045",
+  "enjoyRating": 3,
+  "learnRating": 3
+}
+```
+- `/unitRatings`: This API call returns the same as above, but for **every** unit
+
+## Courses Update
 As part of the version 0.4.x series, we completely overhauled our API to handle smarter and better course map generation. The basic summary API has been overhauled with something like this
 ```
   {
