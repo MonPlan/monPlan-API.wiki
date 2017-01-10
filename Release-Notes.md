@@ -1,6 +1,6 @@
 # v0.4.x
 ## Introduction of Unit Ratings
-As part of the v0.4.20-rc1 update, we released code so that the API can interact with our mongoDB databsae so that we can deliver unit ratings, at this stage all dataset is set to base rating of 3 (3 out of 5), we are planning so that we can deliver unit ratings to all units so that students can stay informed on each rating.
+As part of the v0.4.20-rc1 update, we released code so that the API can interact with our mongoDB database so that we can deliver unit ratings, at this stage all dataset is set to base rating of 3 (3 out of 5), we are planning so that we can deliver unit ratings to all units so that students can stay informed on each rating.
 
 Each Unit Has 2 Ratings:
 - Enjoyability Rating: this rating shows how enjoyable a unit can be
