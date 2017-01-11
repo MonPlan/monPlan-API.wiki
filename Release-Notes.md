@@ -10,8 +10,6 @@ At approximately 12pm and 1pm, two more attacks happened within our limited old 
 
 As there is **no personal information** stored within our environment, we are happy to say that no users have been effected by these events. We are also reviewing our Disaster Recovery Plan, so that we have a lower turnaround time.
 
-You may contact me eric.jiang@monash.edu for more information about these events.
-
 For more info visit: http://www.zdnet.com/article/mongodb-ransacked-now-27000-databases-hit-in-mass-ransom-attacks/
 
 The v0.4.25 update fixes deploy issues as well as critical security flaws within our environment.
