@@ -1,6 +1,7 @@
 # v0.4.x
 ## Security Fixes (v0.4.25)
-11/1/17
+**11/1/17**
+
 As you may have been aware, we recently mirgated to mongoDB so that the API can deliver richer content. Unfortunately, the mongo database was part of a string of attacks on approximately 25,000 mongoDB's across the globe in the past 2-3 weeks. As part of our DRP, we immediately released a backup onto the server database and rollout was completed at approximately 9am AEST. 
 
 We then reviewed security problems within our model, and decided it was too risky to move foward with our server, as such we migrated to a new server, with a more secure environment and configuration files. 
@@ -10,6 +11,7 @@ At approximately 12pm and 1pm, two more attacks happened within our limited old 
 As there is **no personal information** stored within our environment, we are happy to say that no users have been effected by these events. We are also reviewing our Disaster Recovery Plan, so that we have a lower turnaround time.
 
 You may contact me eric.jiang@monash.edu for more information about these events.
+
 For more info visit: http://www.zdnet.com/article/mongodb-ransacked-now-27000-databases-hit-in-mass-ransom-attacks/
 
 The v0.4.25 update fixes deploy issues as well as critical security flaws within our environment.
