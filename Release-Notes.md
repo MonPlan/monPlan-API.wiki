@@ -1,6 +1,6 @@
 # v0.5.x
 ## v0.5.0 Release
-Todays release focuses on getting more data out as well as development testing. This release:
+Todays release focuses on getting more data out as well as development testing. This releases updates the following:
 - uploaded SETU Data into API database
 - updated GET requests
 - uploaded Course Infomation into API database
