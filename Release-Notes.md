@@ -1,3 +1,12 @@
+# v0.5.x
+## v0.5.0 Release
+Todays release focuses on getting more data out as well as development testing. This release:
+- uploaded SETU Data into API database
+- updated GET requests
+- uploaded Course Infomation into API database
+- built demo system of updating unit rating system
+- some minor text and security fixes
+
 # v0.4.x
 ## Security Fixes (v0.4.25)
 **11/1/17**
