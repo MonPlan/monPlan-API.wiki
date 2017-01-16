@@ -1,4 +1,12 @@
 # v0.5.x
+## v0.5.15 Release
+16/1/17
+
+This release updates the API to interact with the result within the rules database within our DataBase. 
+As well as updating coursemaps within the main API database, the courses basic JSON was also updated.
+
+
+
 ## v0.5.0 Release
 Todays release focuses on getting more data out as well as development testing. This releases updates the following:
 - uploaded SETU Data into API database
