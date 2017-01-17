@@ -5,7 +5,8 @@
 This release updates the API to interact with the result within the rules database within our DataBase. 
 As well as updating coursemaps within the main API database, the courses basic JSON was also updated.
 
-
+## v0.5.10 Release
+Snapshots on the API side has been implemented.
 
 ## v0.5.0 Release
 Todays release focuses on getting more data out as well as development testing. This releases updates the following:
