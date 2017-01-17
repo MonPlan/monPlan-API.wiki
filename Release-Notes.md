@@ -1,3 +1,7 @@
+# v0.6.x
+## v0.6.0-pr1
+This update looks at potential security vulnerabilities within the API, most of the security vulnerabilities have been fixed, by updating potential codes. There are however potential security loopholes, which mainly depends on TLS/SSL certificate.
+
 # v0.5.x
 ## v0.5.15 Release
 16/1/17
