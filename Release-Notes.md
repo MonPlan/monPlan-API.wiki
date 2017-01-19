@@ -1,8 +1,8 @@
 # v0.6.x
-## v0.6.0-pr1 (build 2)
+## v0.6.0-pr1 (19/12/17 Build)
 This is a prerelease update, as move foward with more functional, and security patches for the API. This patch allows the server to be in HTTP and HTTPS mode, and depends on a SSL/TLS certificate and private key to be within the `/ssl/` directory for HTTPS to be enabled.
 
-## v0.6.0-pr1
+## v0.6.0-pr1 (18/12/17 Build)
 This update looks at potential security vulnerabilities within the API, most of the security vulnerabilities have been fixed, by updating potential codes. There are however potential security loopholes, which mainly depends on TLS/SSL certificate.
 
 # v0.5.x
