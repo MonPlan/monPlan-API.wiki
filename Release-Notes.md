@@ -1,4 +1,10 @@
+# v0.7.x
+_Notes coming soon!_
+
 # v0.6.x
+## v0.6.0-Final (1/2/17 Build)
+This was released as v0.7.0 (Java Migration is in the works, this repository will not be updated. However release notes will continued to be updated throughout releases.
+
 ## v0.6.0-pr1 (19/12/17 Build)
 This is a prerelease update, as move foward with more functional, and security patches for the API. This patch allows the server to be in HTTP and HTTPS mode, and depends on a SSL/TLS certificate and private key to be within the `/ssl/` directory for HTTPS to be enabled.
 
