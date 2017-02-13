@@ -3,43 +3,9 @@ Unlike our original API (https://github.com/MonashUnitPlanner/monPlan-API), this
 
 To use this API go to https://monplan-api-dev.appspot.com/
 
-
-API Version: `v0.7.0-preview`
-
-This original project has now **depreciated** as we are moving to a Java Environment for interaction with _Google App Engine's Datastore_
-
-# To Do
-* [x] Implement CORS into Header to allow for cross origin requests   (`Access-Control-Allow-Origin → *`)
-
-## Basic
-* [x] Common Teaching Periods
-
-## Units
-* [x] Basic Unit Info
-* [x] Unit Info based off Unit Rules
-* [X] Unit Rules
-
-## Courses
-* [x] Loading Course maps (`WARNING: We have restructured on how to call this`)
-* [x] Course Maps
-* [x] Course Info based off Course ID
-
-## Snapshots
-* [ ] Gettings snapshots based off entity's `id`
-* [ ] Inserting new snapshot based off body of **POST** request
-
-
-
 ---
-
-
-
-
 # Usage
 The tables below will update periodically once a API call is available
-
-
-
 
 ## Instructions
 
