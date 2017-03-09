@@ -1,5 +1,8 @@
 # v0.7.x
-_Notes coming soon!_
+## v0.7.0 
+API pushed over to Java using 3wks thundr package. API calls are now powered by `Google Datastore` providing a more reliable and slightly faster connection. 
+
+The API Server and our main app server will be moved over to Google's Sydney Datacenter, once Google releases the access to GAE in Sydney. The source code will be hosted over at gitlab.com
 
 # v0.6.x
 ## v0.6.0-Final (1/2/17 Build)
