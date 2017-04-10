@@ -1,4 +1,7 @@
 # v0.7.x
+## v0.7.1
+We have migrated our API code over to a Private Org GitHub Repository. Access to our API can be requested over esol-stft-monplan-l@monash.edu
+
 ## v0.7.0 
 API pushed over to Java using 3wks thundr package. API calls are now powered by `Google Datastore` providing a more reliable and slightly faster connection. 
 
