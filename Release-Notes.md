@@ -1,5 +1,5 @@
 # v0.7.x
-## v0.7.1
+## v0.7.10 (10/4/17 Build)
 We have migrated our API code over to a Private Org GitHub Repository. Access to our API can be requested over esol-stft-monplan-l@monash.edu
 
 ## v0.7.0 
