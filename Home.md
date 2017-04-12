@@ -7,20 +7,7 @@ The API is not backwards-compatible, any application that uses the API must upgr
 
 # How our API works
 The API is designed to be robust, broken down into smaller packages allowing it so that if it breaks, only the packages break. Heres how the directory layer looks like (as of v0.3.15-rc2)
-```
-|
-|-- app
-    |-- courses	
-    |-- units
-    |-- v0.2
-    |-- specialisations
-|-- auth	
-|-- .gitignore
-|-- LICENSE
-|-- README.md
-|-- package.json
-|-- server.js
-```
 
-Then when you call the api, `server.js` does the relevant route (if missing it will repond with `CANNOT GET blah`), then each individual subdirectory under `/app/` does the relevant route, it will respond with either a status `404 (missing)`
-or a `status 200` then it will respond with the result. Typically these routers use `Binary Search` if necessary.
+Then when you call the api, `server.js` does the relevant route (if missing it will repond with `CANNOT GET blah`), then each individual subdirectory under `/app/` does the relevant route, it will respond with either a status `404 (missing)` a status `500 (Server OK)` or a `status 200` then it will respond with the result.
+
+We do query's do our database which is powered by Google's Datastore. The public release API is powered by MongoDB 
