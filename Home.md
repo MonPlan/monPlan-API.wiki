@@ -1,3 +1,8 @@
+---
+
+All versions previous to `v0.7.0` has been depreciated. Visit https://github.com/MonashUnitPlanner/monPlan-API/wiki/v0.7.0-API-Calls for more info on the new API Calls.
+
+---
 As the developers of monPlan, we would like to welcome you and thank you as you take your time visiting this Wiki.
 
 # Introduction
